@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Buscar páginas web</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f5f7fb;
+      --surface: #fff;
+      --text: #192138;
+      --muted: #4a5871;
+      --accent: #214b99;
+      --line: #c6cfdf;
+      font-family: system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #111827;
+        --surface: #182237;
+        --text: #eef2ff;
+        --muted: #b7c3d9;
+        --accent: #a9c7ff;
+        --line: #51617b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--text); }
+    main { max-width: 56rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+    header { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; flex-wrap: wrap; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); letter-spacing: -.04em; }
+    a { color: var(--accent); text-underline-offset: .15em; }
+    .filters {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      gap: .9rem;
+      margin-top: 1.4rem;
+      padding: 1rem;
+      border: 1px solid var(--line);
+      border-radius: .75rem;
+      background: var(--surface);
+    }
+    label { display: grid; gap: .4rem; min-width: 0; font-weight: 650; }
+    input, select, button {
+      min-width: 0;
+      max-width: 100%;
+      min-height: 2.75rem;
+      border: 1px solid var(--line);
+      border-radius: .45rem;
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      padding: .5rem .65rem;
+    }
+    input::placeholder { color: var(--muted); opacity: 1; }
+    button { cursor: pointer; color: var(--accent); font-weight: 650; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    #status { color: var(--muted); margin: 1.2rem 0 .45rem; }
+    ul { list-style: none; padding: 0; margin: 0 0 1rem; }
+    li { padding: .95rem 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+    li a { font-size: 1.06rem; font-weight: 700; }
+    li p { margin: .25rem 0 0; line-height: 1.45; }
+    .category { color: var(--muted); font-size: .88rem; }
+    @media (max-width: 36rem) { .filters { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Páginas web</h1>
+      <a href="https://github.com/arpz-dev/websites#páginas-web">Volver al README</a>
+    </header>
+    <div class="filters" role="search" aria-label="Buscar en el directorio">
+      <label for="query">Buscar por nombre o categoría
+        <input id="query" type="search" placeholder="Ej. LogoCreator o Imágenes y diseño" autocomplete="off" disabled>
+      </label>
+      <label for="category">Categoría
+        <select id="category" disabled><option value="">Todas las categorías</option></select>
+      </label>
+    </div>
+    <noscript>Activa JavaScript para usar el buscador.</noscript>
+    <p id="status" role="status">Cargando enlaces…</p>
+    <ul id="results" aria-label="Resultados"></ul>
+    <button id="more" type="button" hidden>Ver más resultados</button>
+  </main>
+  <script>
+    const queryInput = document.querySelector('#query');
+    const categorySelect = document.querySelector('#category');
+    const results = document.querySelector('#results');
+    const status = document.querySelector('#status');
+    const more = document.querySelector('#more');
+    const pageSize = 30;
+    const collator = new Intl.Collator('es', { sensitivity: 'base' });
+    let directory = [];
+    let shown = 0;
+    let matches = [];
+
+    function normalize(text) {
+      return text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').trim();
+    }
+
+    function decode(text) {
+      const entities = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", '#x27': "'" };
+      return text.replace(/&(amp|lt|gt|quot|#39|#x27);/g, (_, entity) => entities[entity])
+        .replace(/\\([\\[\]|])/g, '$1');
+    }
+
+    function parseDirectory(markdown) {
+      const levels = [];
+      const links = [];
+      for (const rawLine of markdown.split('\n')) {
+        const line = rawLine.trim();
+        if (line === '<details>') {
+          levels.push('');
+        } else if (line === '</details>') {
+          levels.pop();
+        } else {
+          const summary = line.match(/^<summary><(?:h2|strong)>(.*)<\/(?:h2|strong)><\/summary>$/);
+          if (summary && levels.length) {
+            levels[levels.length - 1] = decode(summary[1]);
+            continue;
+          }
+          const entry = line.match(/^- \[(.+)\]\(<(https?:\/\/[^>]+)>\) — (.+)$/i);
+          if (!entry || !levels[0]) continue;
+          const name = decode(entry[1]);
+          const categories = levels.filter(Boolean);
+          links.push({
+            name,
+            url: entry[2],
+            description: decode(entry[3]),
+            categories,
+            nameKey: normalize(name),
+            searchKey: normalize([name, ...categories].join(' '))
+          });
+        }
+      }
+      return links;
+    }
+
+    function findLinks(links, query, category) {
+      const term = normalize(query);
+      const words = term.split(/\s+/).filter(Boolean);
+      return links.filter(link => (!category || link.categories[0] === category) &&
+        words.every(word => link.searchKey.includes(word)))
+        .sort((a, b) => {
+          const rank = link => Number(Boolean(term) && link.nameKey.includes(term));
+          return rank(b) - rank(a) || collator.compare(a.name, b.name);
+        });
+    }
+
+    function showNextPage() {
+      const list = document.createDocumentFragment();
+      for (const link of matches.slice(shown, shown + pageSize)) {
+        const item = document.createElement('li');
+        const anchor = document.createElement('a');
+        anchor.textContent = link.name;
+        anchor.href = link.url;
+        const description = document.createElement('p');
+        description.textContent = link.description;
+        const category = document.createElement('p');
+        category.className = 'category';
+        category.textContent = link.categories.join(' › ');
+        item.append(anchor, description, category);
+        list.append(item);
+      }
+      results.append(list);
+      shown = Math.min(shown + pageSize, matches.length);
+      more.hidden = shown >= matches.length;
+    }
+
+    function updateResults() {
+      matches = findLinks(directory, queryInput.value, categorySelect.value);
+      shown = 0;
+      results.replaceChildren();
+      status.textContent = matches.length
+        ? `${matches.length} ${matches.length === 1 ? 'resultado' : 'resultados'}`
+        : 'No se encontraron páginas. Prueba otro término o categoría.';
+      showNextPage();
+    }
+
+    async function loadDirectory() {
+      try {
+        const response = await fetch('./README.md');
+        if (!response.ok) throw new Error('README no disponible');
+        directory = parseDirectory(await response.text());
+        if (!directory.length) throw new Error('No hay enlaces para buscar');
+        const categories = new Set(directory.map(link => link.categories[0]));
+        for (const category of [...categories].sort(collator.compare)) {
+          categorySelect.add(new Option(category, category));
+        }
+        queryInput.disabled = false;
+        categorySelect.disabled = false;
+        queryInput.addEventListener('input', updateResults);
+        categorySelect.addEventListener('change', updateResults);
+        more.addEventListener('click', showNextPage);
+        updateResults();
+      } catch {
+        status.textContent = 'No se pudo cargar el directorio. Recarga la página o abre el README.';
+      }
+    }
+
+    loadDirectory();
+  </script>
+</body>
+</html>
