@@ -1,6 +1,10 @@
 # Páginas web
 
-[![Abrir el buscador de páginas web](./search-bar.svg)](https://arpz-dev.github.io/websites/ "Abrir el buscador")
+<p align="center">
+  <a href="https://arpz-dev.github.io/websites/" title="Abrir el buscador">
+    <img src="./search-bar.svg" alt="Abrir el buscador de páginas web">
+  </a>
+</p>
 
 <details>
 <summary><h2>Imágenes y diseño</h2></summary>
