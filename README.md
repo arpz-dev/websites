@@ -1,9 +1,7 @@
 # Directorio de enlaces
 
-## Directorio por temas
-
 <details>
-<summary><strong>Imágenes y diseño</strong></summary>
+<summary><h2>Imágenes y diseño</h2></summary>
 
 - [ClipartMax](<https://www.clipartmax.com/>) — Buscar imágenes y cliparts PNG
 - [Photopea](<https://www.photopea.com/>) — Editor de imágenes en línea
@@ -12,11 +10,42 @@
 - [Watermarkly · Redimensionar GIF](<https://watermarkly.com/es/resize-gif/>) — Cambia el ancho y el alto de un GIF animado en el navegador
 - [Ezgif · Recortar GIF](<https://ezgif.com/crop/ezgif-482806ffd06d9e12.gif.html>) — Recorta el área visible de un GIF animado
 - [Pixelcrash](<https://www.pixelcrash.xyz/>) — Dominio señalado por Gridinsoft como posible sitio de phishing
+- [Wii Cursors](<https://www.rw-designer.com/cursor-set/wii>) — Recurso de edición gráfica o diseño
+- [All effects](<https://photofunia.com/>) — PhotoFunia: Free pic editor online with library of picture effects & photo filters
+- [Webcam Toy](<https://webcamtoy.com/es/>) — Haz fotos con más de 80 efectos para la cámara web
+- [Camera Online](<https://airbrush.com/es/camera-online>) — Toma tiras de fotos como en un fotomatón real
+- [joinmymoment.com](<https://joinmymoment.com/es/free-photo-booth>) — JoinMyMoment - Fotomatón online gratuito - Digibooth
+- [passport-photo.online](<https://passport-photo.online/es-es/fotomaton-cerca-de-mi>) — Dónde conseguir una foto carnet cerca de mí
+- [Home • Gift Egwuenu](<https://giftegwuenu.com/>) — Recurso de edición gráfica o diseño
+- [DaVinci Resolve \| Blackmagic Design](<https://www.blackmagicdesign.com/es/products/davinciresolve/>) — Recurso de edición gráfica o diseño
+- [🍎 Emojis.Wiki](<https://emojis.wiki/es/>) — Enciclopedia de Emoji 💪🌎🏆😘
+- [Script &gt; Manuscrito \| dafont.com](<https://www.dafont.com/es/theme.php?cat=603>) — Recurso de edición gráfica o diseño
+- [encycolorpedia.es](<https://encycolorpedia.es/12a14b>) — #12a14b Código Hex de Combinaciones de colores, Paletas y Pinturas
+- [Trimble](<https://sketchup.trimble.com/es>) — SketchUp: Software de diseño 3D
+- [macOSicons](<https://macosicons.com/es/apps>) — Browse macOS icons by app
+- [macosicons.com](<https://macosicons.com/es>) — Iconos de macOS: más de 30.000 iconos de macOS gratuitos
+- [icon-icons.com](<https://icon-icons.com/>) — Free and premium icons in SVG, PNG, ICO and ICNS formats
+- [Recortar Imagen](<https://evernote.com/es-es/image-annotation/crop-image>) — Recurso de edición gráfica o diseño
+- [rawpixel](<https://www.rawpixel.com/image/14765249/png-fur-letter-pink-white-background-accessories?utm_medium=organic&utm_source=Pinterest>) — PNG Fur letter pink white
+- [Dribbble](<https://dribbble.com/>) — Discover the World’s Top Designers & Creative Professionals
+- [asciii.com](<https://www.asciii.com/>) — ASCII Art Generator - Convert Images to Text Art | asciii.com
+- [ASCII Magic](<https://www.ascii-magic.com/>) — Free ASCII Art Generator, Image & Video to ASCII
+- [ascii-magic.com](<https://www.ascii-magic.com/app>) — ASCII Magic Editor, Free Online Image & Video Shader Tool
+- [TextPaint](<https://textpaint.com/>) — Create ASCII Art with Characters Online
+- [ASCIIFlow](<https://asciiflow.com/#/>) — Recurso de edición gráfica o diseño
+- [gnome-look.org](<https://www.gnome-look.org/p/2368964>) — Mignon-Pastel Icon Theme - Gnome-look.org
+- [PI7 Foto: comprime y edita imágenes](<https://image.pi7.org/es>) — Recurso de edición gráfica o diseño
+- [Browse Fonts - Google Fonts](<https://fonts.google.com/>) — Recurso de edición gráfica o diseño
+- [dump](<https://dump.cam/>) — Creative photo editor for social media posts
+- [Cutout.Pro](<https://www.cutout.pro/es/face-cutout-bighead-cutout>) — Recorte de caras para componer dibujos animados
+- [lottiefiles.com](<https://lottiefiles.com/es/>) — LottieFiles: Download Free lightweight animations for website & apps.
+- [LottieFiles Blog](<https://lottiefiles.com/blog/working-with-lottie-animations/generative-icons-free-animated-ui-icons?via=top_nav>) — Generative Icons: Open-Source Animated UI Icons for Your App
+- [PNG to ICO Converter](<https://convertico.com/>) — Free Online ICO & Icon Converter
 
 </details>
 
 <details>
-<summary><strong>Modelos 3D</strong></summary>
+<summary><h2>Modelos 3D</h2></summary>
 
 - [Sketchfab · Emojis](<https://sketchfab.com/search?q=emojis&type=models>) — Resultados de búsqueda de modelos 3D de emojis
 - [Hyper3D · Rodin](<https://hyper3d.ai/workspace/rodin>) — Genera modelos 3D a partir de texto o imágenes
@@ -25,7 +54,7 @@
 </details>
 
 <details>
-<summary><strong>Audio</strong></summary>
+<summary><h2>Audio</h2></summary>
 
 - [Cleanvoice](<https://app.cleanvoice.ai/beta>) — Elimina muletillas y silencios de grabaciones de voz
 - [ParrotNotes · Comprimir audio](<https://parrotnotes.app/es/tools/comprimir-audio>) — Reduce el tamaño de un archivo de audio en el navegador
@@ -33,24 +62,42 @@
 </details>
 
 <details>
-<summary><strong>Markdown y GitHub</strong></summary>
+<summary><h2>Markdown y GitHub</h2></summary>
 
 - [Editor.md](<https://pandao.github.io/>) — Editor de Markdown con vista previa
 - [Profile README Generator](<https://profile-readme-generator.com/es>) — Creador de README para perfiles de GitHub
 - [Badgen](<https://badgen.net/help#generators>) — Generador de insignias para README
 - [Awesome GitHub · Generador](<https://awesomegithub.web.app/generate>) — Crea un README de perfil con estadísticas de GitHub y vista previa
+- [github.com](<https://github.com/Genymobile/scrcpy/releases/tag/v3.3.1>) — Release scrcpy v3.3.1 · Genymobile/scrcpy · GitHub
+- [GitHub](<https://github.com/jivoi/awesome-osint?tab=readme-ov-file>) — jivoi/awesome-osint: :scream: A curated list of amazingly awesome OSINT
+- [Github Icons, Logos, Symbols](<https://icons8.com/icons/set/github>) — Free Download PNG, SVG
+- [Marcos Ruiz](<https://marcosruiz.github.io/posts/tutorial-introduccion-a-packet-tracer/>) — Tutorial: Introducción a Packet Tracer
+- [Profile Readme Generator](<https://profile-readme-generator.com/en>) — Recurso para perfiles, documentación o proyectos de código
+- [gitascii.com](<https://gitascii.com/>) — GitAscii — GitHub Profile README & ASCII Generator | GitAscii
+- [GPRM : GitHub Profile ReadMe Maker](<https://gprm.itsvg.in/>) — Recurso para perfiles, documentación o proyectos de código
+- [GitHub Profile Readme Generator](<https://githubprofile.com/>) — Create an awesome GitHub profile in minutes
+- [Awesome Github Profile](<https://zzetao.github.io/awesome-github-profile/>) — Recurso para perfiles, documentación o proyectos de código
+- [githubachievements.com](<https://githubachievements.com/>) — 100% Guide to Get Github Achievements in 2025
 
 </details>
 
 <details>
-<summary><strong>Desarrollo web</strong></summary>
+<summary><h2>Desarrollo web</h2></summary>
 
 - [CodePen · Demo de sabosugi](<https://codepen.io/sabosugi/full/bNegbmy>) — Demostración interactiva de efectos visuales de tramado y ASCII
+- [kiro.dev](<https://kiro.dev/>) — Kiro: Bring engineering rigor to agentic development
+- [es.squarespace.com](<https://es.squarespace.com/>) — Creador de páginas web – Crea tu propio sitio web fácilmente — Squarespace
+- [Robb Owen](<https://robbowen.digital/>) — Independent Creative Developer
+- [Cassie Evans's Blog](<https://www.cassie.codes/>) — Recurso para crear o desarrollar sitios web
+- [React Bits](<https://reactbits.dev/>) — Animated UI Components For React
+- [daisyUI](<https://daisyui.com/>) — Tailwind CSS Component Library
+- [protocol-explorer-alpha.vercel.app](<https://protocol-explorer-alpha.vercel.app/>) — Protocol Explorer · Learn how the internet works
+- [Anime.js](<https://animejs.com/>) — JavaScript Animation Engine
 
 </details>
 
 <details>
-<summary><strong>Estudios y aprendizaje</strong></summary>
+<summary><h2>Estudios y aprendizaje</h2></summary>
 
 - [ESIC · DAM y DAW](<https://www.esic.edu/landings/cf-dam-daw>) — Información sobre los ciclos formativos
 - [AWS Educate](<https://www.awseducate.com/student/s/content>) — Cursos de AWS
@@ -63,7 +110,7 @@
 </details>
 
 <details>
-<summary><strong>Inteligencia artificial</strong></summary>
+<summary><h2>Inteligencia artificial</h2></summary>
 
 - [Blackbox AI](<https://www.blackbox.ai/>) — Asistente de programación
 - [Pippit](<https://www.pippit.ai/es-es>) — Creación de vídeo y contenido
@@ -72,56 +119,6 @@
 - [PopAi](<https://www.popai.pro/es/ai-presentation>) — Creación de presentaciones
 - [SmallPPT](<https://smallppt.com/es>) — Creación de presentaciones
 - [LearningML · Editor](<https://learningml.org/lml-editor/>) — Entrena modelos para clasificar textos, imágenes y datos numéricos
-
-</details>
-
-<details>
-<summary><strong>PDF y gestión de enlaces</strong></summary>
-
-- [PDF24 · Herramientas](<https://tools.pdf24.org/es/todas-las-herramientas>) — Unir, dividir y comprimir PDF
-- [PDF24 · PNG a PDF](<https://tools.pdf24.org/es/png-a-pdf>) — Convertir imágenes a PDF
-- [Linktree](<https://linktr.ee/>) — Página de enlaces
-- [Enlace corto de Google](<https://g.co/kgs/rCdEFJ>) — Abre el Doodle del Día de la Tierra de 2015, con un test para descubrir qué animal eres
-- [JJL Moya · Enlace de descarga directa de Drive](<https://www.jjlmoya.es/utilidades/enlace-descarga-directa-google-drive/>) — Convierte un enlace compartido de Google Drive en un enlace de descarga directa
-
-</details>
-
-<details>
-<summary><strong>Redes</strong></summary>
-
-- [WinBox de MikroTik](<https://mikrotik.com/download/winbox>) — Configuración de routers
-
-</details>
-
-<details>
-<summary><strong>Mapas</strong></summary>
-
-- [Mapa Radar](<https://maparadar.es/>) — Consulta ubicaciones de radares de tráfico en España
-
-</details>
-
-<details>
-<summary><strong>Descargas y juegos</strong></summary>
-
-- [URLGD](<https://urlgd.com/>) — Herramientas para descargar documentos de Google Drive y convertir PDF a JPG
-- [AnkerGames · LEGO Star Wars: The Force Awakens](<https://ankergames.net/game/lego-star-wars-the-force-awakens>) — Página del juego de aventura de LEGO basado en El despertar de la Fuerza
-- [Patches](<https://patchesgameonline.com/es>) — Rompecabezas de lógica espacial en el que completas figuras siguiendo pistas
-- [Google Doodles](<https://www.google.com/doodles/?hl=es-419>) — Archivo de ilustraciones, animaciones y juegos conmemorativos de Google
-
-</details>
-
-<details>
-<summary><strong>Accesorios de escritorio</strong></summary>
-
-- [Work Louder · WRK Mat](<https://worklouder.cc/wrk-mat>) — Alfombrilla de escritorio
-
-</details>
-
-## Marcadores del navegador
-
-<details>
-<summary><strong>Marcadores de IA</strong></summary>
-
 - [Google Gemini](<https://gemini.google.com/app>) — Asistente de Google para consultas y creación de contenido
 - [ChatGPT](<https://chatgpt.com/>) — Asistente conversacional de OpenAI
 - [Claude](<https://claude.ai/new>) — Asistente conversacional de Anthropic
@@ -133,11 +130,67 @@
 - [Grok](<https://grok.com/>) — Asistente conversacional de xAI
 - [SpaceXSI](<https://x.ai/news/designing-grok-bot>) — Designing Grok Bot for a world of persistent agents
 - [ATSFriendly.com](<https://www.atsfriendly.com/>) — Free ATS Friendly Resume Checker
+- [posterlounge.es](<https://www.posterlounge.es/artistas/claude-monet/>) — Cuadros de Claude Monet | Posterlounge.es
+- [bolt.new](<https://bolt.new/>) — Bolt AI builder: Websites, apps & prototypes
+- [OpenJam](<https://openjam.ai/feminist_skink_724>) — Collaborative protoyping for software teams
+- [v0 by Vercel](<https://v0.app/>) — Build Full-Stack Web Apps with AI
+- [vercel.com](<https://vercel.com/>) — Vercel: Build and deploy the best web experiences with the AI Cloud
+- [replit.com](<https://replit.com/>) — Replit – Build apps and sites with AI - Replit
+- [Notion](<https://www.notion.com/es/product>) — El espacio de trabajo con IA que trabaja para ti.
+- [Magnific (antes Freepik)](<https://www.magnific.com/es>) — La plataforma creativa de IA
+- [huntscreens.com](<https://huntscreens.com/es/products/readmekraft>) — ReadmeKraft: Genera README de GitHub con IA
+- [HuntScreens](<https://huntscreens.com/es>) — Descubre nuevas herramientas de IA que vale la pena probar
+- [usagemeter.app](<https://usagemeter.app/es>) — Claude Usage Meter: tus límites de Claude en tiempo real
+- [Escalador - Pixelcut](<https://www.pixelcut.ai/es/t/upscaler>) — Herramienta o recurso sobre inteligencia artificial
+- [iArt.ai](<https://www.iart.ai/es/javascript-animation>) — Creador de animaciones JavaScript con IA
+- [webreactiva.com](<https://www.webreactiva.com/blog/mejores-skills-codex>) — Las mejores skills para Codex: potencia tu desarrollo con agentes de IA
 
 </details>
 
 <details>
-<summary><strong>Trabajo y estudios</strong></summary>
+<summary><h2>PDF y gestión de enlaces</h2></summary>
+
+- [PDF24 · Herramientas](<https://tools.pdf24.org/es/todas-las-herramientas>) — Unir, dividir y comprimir PDF
+- [PDF24 · PNG a PDF](<https://tools.pdf24.org/es/png-a-pdf>) — Convertir imágenes a PDF
+- [Linktree](<https://linktr.ee/>) — Página de enlaces
+- [Enlace corto de Google](<https://g.co/kgs/rCdEFJ>) — Abre el Doodle del Día de la Tierra de 2015, con un test para descubrir qué animal eres
+- [JJL Moya · Enlace de descarga directa de Drive](<https://www.jjlmoya.es/utilidades/enlace-descarga-directa-google-drive/>) — Convierte un enlace compartido de Google Drive en un enlace de descarga directa
+
+</details>
+
+<details>
+<summary><h2>Redes</h2></summary>
+
+- [WinBox de MikroTik](<https://mikrotik.com/download/winbox>) — Configuración de routers
+
+</details>
+
+<details>
+<summary><h2>Mapas</h2></summary>
+
+- [Mapa Radar](<https://maparadar.es/>) — Consulta ubicaciones de radares de tráfico en España
+
+</details>
+
+<details>
+<summary><h2>Descargas y juegos</h2></summary>
+
+- [URLGD](<https://urlgd.com/>) — Herramientas para descargar documentos de Google Drive y convertir PDF a JPG
+- [AnkerGames · LEGO Star Wars: The Force Awakens](<https://ankergames.net/game/lego-star-wars-the-force-awakens>) — Página del juego de aventura de LEGO basado en El despertar de la Fuerza
+- [Patches](<https://patchesgameonline.com/es>) — Rompecabezas de lógica espacial en el que completas figuras siguiendo pistas
+- [Google Doodles](<https://www.google.com/doodles/?hl=es-419>) — Archivo de ilustraciones, animaciones y juegos conmemorativos de Google
+
+</details>
+
+<details>
+<summary><h2>Accesorios de escritorio</h2></summary>
+
+- [Work Louder · WRK Mat](<https://worklouder.cc/wrk-mat>) — Alfombrilla de escritorio
+
+</details>
+
+<details>
+<summary><h2>Trabajo y estudios</h2></summary>
 
 - [Gmail](<https://mail.google.com/>) — Correo electrónico de Google
 - [Google Drive](<https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-hero-goto>) — Almacenamiento y gestión de archivos en la nube
@@ -296,7 +349,7 @@
 </details>
 
 <details>
-<summary><strong>Ocio, cultura y viajes</strong></summary>
+<summary><h2>Ocio, cultura y viajes</h2></summary>
 
 <details>
 <summary><strong>Arquitectura</strong></summary>
@@ -724,7 +777,7 @@
 </details>
 
 <details>
-<summary><strong>Tecnología</strong></summary>
+<summary><h2>Tecnología</h2></summary>
 
 - [AirNav Radar](<https://en.airnavradar.com/>) — Recurso tecnológico
 - [PeekYou](<https://www.peekyou.com/>) — Recurso tecnológico
@@ -1155,21 +1208,7 @@
 </details>
 
 <details>
-<summary><strong>Desarrollo web</strong></summary>
-
-- [kiro.dev](<https://kiro.dev/>) — Kiro: Bring engineering rigor to agentic development
-- [es.squarespace.com](<https://es.squarespace.com/>) — Creador de páginas web – Crea tu propio sitio web fácilmente — Squarespace
-- [Robb Owen](<https://robbowen.digital/>) — Independent Creative Developer
-- [Cassie Evans's Blog](<https://www.cassie.codes/>) — Recurso para crear o desarrollar sitios web
-- [React Bits](<https://reactbits.dev/>) — Animated UI Components For React
-- [daisyUI](<https://daisyui.com/>) — Tailwind CSS Component Library
-- [protocol-explorer-alpha.vercel.app](<https://protocol-explorer-alpha.vercel.app/>) — Protocol Explorer · Learn how the internet works
-- [Anime.js](<https://animejs.com/>) — JavaScript Animation Engine
-
-</details>
-
-<details>
-<summary><strong>Educación y consulta</strong></summary>
+<summary><h2>Educación y consulta</h2></summary>
 
 - [Wii Cursors](<https://es.pinterest.com/pin/905575437595973671/>) — Material de estudio o consulta
 - [freecomputerbooks.com](<https://freecomputerbooks.com/>) — Free Computer, Programming, Mathematics, Technical Books, Lecture Notes and Tutorials
@@ -1184,80 +1223,7 @@
 </details>
 
 <details>
-<summary><strong>Imágenes y diseño</strong></summary>
-
-- [Wii Cursors](<https://www.rw-designer.com/cursor-set/wii>) — Recurso de edición gráfica o diseño
-- [All effects](<https://photofunia.com/>) — PhotoFunia: Free pic editor online with library of picture effects & photo filters
-- [Webcam Toy](<https://webcamtoy.com/es/>) — Haz fotos con más de 80 efectos para la cámara web
-- [Camera Online](<https://airbrush.com/es/camera-online>) — Toma tiras de fotos como en un fotomatón real
-- [joinmymoment.com](<https://joinmymoment.com/es/free-photo-booth>) — JoinMyMoment - Fotomatón online gratuito - Digibooth
-- [passport-photo.online](<https://passport-photo.online/es-es/fotomaton-cerca-de-mi>) — Dónde conseguir una foto carnet cerca de mí
-- [Home • Gift Egwuenu](<https://giftegwuenu.com/>) — Recurso de edición gráfica o diseño
-- [DaVinci Resolve \| Blackmagic Design](<https://www.blackmagicdesign.com/es/products/davinciresolve/>) — Recurso de edición gráfica o diseño
-- [🍎 Emojis.Wiki](<https://emojis.wiki/es/>) — Enciclopedia de Emoji 💪🌎🏆😘
-- [Script &gt; Manuscrito \| dafont.com](<https://www.dafont.com/es/theme.php?cat=603>) — Recurso de edición gráfica o diseño
-- [encycolorpedia.es](<https://encycolorpedia.es/12a14b>) — #12a14b Código Hex de Combinaciones de colores, Paletas y Pinturas
-- [Trimble](<https://sketchup.trimble.com/es>) — SketchUp: Software de diseño 3D
-- [macOSicons](<https://macosicons.com/es/apps>) — Browse macOS icons by app
-- [macosicons.com](<https://macosicons.com/es>) — Iconos de macOS: más de 30.000 iconos de macOS gratuitos
-- [icon-icons.com](<https://icon-icons.com/>) — Free and premium icons in SVG, PNG, ICO and ICNS formats
-- [Recortar Imagen](<https://evernote.com/es-es/image-annotation/crop-image>) — Recurso de edición gráfica o diseño
-- [rawpixel](<https://www.rawpixel.com/image/14765249/png-fur-letter-pink-white-background-accessories?utm_medium=organic&utm_source=Pinterest>) — PNG Fur letter pink white
-- [Dribbble](<https://dribbble.com/>) — Discover the World’s Top Designers & Creative Professionals
-- [asciii.com](<https://www.asciii.com/>) — ASCII Art Generator - Convert Images to Text Art | asciii.com
-- [ASCII Magic](<https://www.ascii-magic.com/>) — Free ASCII Art Generator, Image & Video to ASCII
-- [ascii-magic.com](<https://www.ascii-magic.com/app>) — ASCII Magic Editor, Free Online Image & Video Shader Tool
-- [TextPaint](<https://textpaint.com/>) — Create ASCII Art with Characters Online
-- [ASCIIFlow](<https://asciiflow.com/#/>) — Recurso de edición gráfica o diseño
-- [gnome-look.org](<https://www.gnome-look.org/p/2368964>) — Mignon-Pastel Icon Theme - Gnome-look.org
-- [PI7 Foto: comprime y edita imágenes](<https://image.pi7.org/es>) — Recurso de edición gráfica o diseño
-- [Browse Fonts - Google Fonts](<https://fonts.google.com/>) — Recurso de edición gráfica o diseño
-- [dump](<https://dump.cam/>) — Creative photo editor for social media posts
-- [Cutout.Pro](<https://www.cutout.pro/es/face-cutout-bighead-cutout>) — Recorte de caras para componer dibujos animados
-- [lottiefiles.com](<https://lottiefiles.com/es/>) — LottieFiles: Download Free lightweight animations for website & apps.
-- [LottieFiles Blog](<https://lottiefiles.com/blog/working-with-lottie-animations/generative-icons-free-animated-ui-icons?via=top_nav>) — Generative Icons: Open-Source Animated UI Icons for Your App
-- [PNG to ICO Converter](<https://convertico.com/>) — Free Online ICO & Icon Converter
-
-</details>
-
-<details>
-<summary><strong>Inteligencia artificial</strong></summary>
-
-- [posterlounge.es](<https://www.posterlounge.es/artistas/claude-monet/>) — Cuadros de Claude Monet | Posterlounge.es
-- [bolt.new](<https://bolt.new/>) — Bolt AI builder: Websites, apps & prototypes
-- [OpenJam](<https://openjam.ai/feminist_skink_724>) — Collaborative protoyping for software teams
-- [v0 by Vercel](<https://v0.app/>) — Build Full-Stack Web Apps with AI
-- [vercel.com](<https://vercel.com/>) — Vercel: Build and deploy the best web experiences with the AI Cloud
-- [replit.com](<https://replit.com/>) — Replit – Build apps and sites with AI - Replit
-- [Notion](<https://www.notion.com/es/product>) — El espacio de trabajo con IA que trabaja para ti.
-- [Magnific (antes Freepik)](<https://www.magnific.com/es>) — La plataforma creativa de IA
-- [huntscreens.com](<https://huntscreens.com/es/products/readmekraft>) — ReadmeKraft: Genera README de GitHub con IA
-- [HuntScreens](<https://huntscreens.com/es>) — Descubre nuevas herramientas de IA que vale la pena probar
-- [usagemeter.app](<https://usagemeter.app/es>) — Claude Usage Meter: tus límites de Claude en tiempo real
-- [Escalador - Pixelcut](<https://www.pixelcut.ai/es/t/upscaler>) — Herramienta o recurso sobre inteligencia artificial
-- [iArt.ai](<https://www.iart.ai/es/javascript-animation>) — Creador de animaciones JavaScript con IA
-- [webreactiva.com](<https://www.webreactiva.com/blog/mejores-skills-codex>) — Las mejores skills para Codex: potencia tu desarrollo con agentes de IA
-
-</details>
-
-<details>
-<summary><strong>Markdown y GitHub</strong></summary>
-
-- [github.com](<https://github.com/Genymobile/scrcpy/releases/tag/v3.3.1>) — Release scrcpy v3.3.1 · Genymobile/scrcpy · GitHub
-- [GitHub](<https://github.com/jivoi/awesome-osint?tab=readme-ov-file>) — jivoi/awesome-osint: :scream: A curated list of amazingly awesome OSINT
-- [Github Icons, Logos, Symbols](<https://icons8.com/icons/set/github>) — Free Download PNG, SVG
-- [Marcos Ruiz](<https://marcosruiz.github.io/posts/tutorial-introduccion-a-packet-tracer/>) — Tutorial: Introducción a Packet Tracer
-- [Profile Readme Generator](<https://profile-readme-generator.com/en>) — Recurso para perfiles, documentación o proyectos de código
-- [gitascii.com](<https://gitascii.com/>) — GitAscii — GitHub Profile README & ASCII Generator | GitAscii
-- [GPRM : GitHub Profile ReadMe Maker](<https://gprm.itsvg.in/>) — Recurso para perfiles, documentación o proyectos de código
-- [GitHub Profile Readme Generator](<https://githubprofile.com/>) — Create an awesome GitHub profile in minutes
-- [Awesome Github Profile](<https://zzetao.github.io/awesome-github-profile/>) — Recurso para perfiles, documentación o proyectos de código
-- [githubachievements.com](<https://githubachievements.com/>) — 100% Guide to Get Github Achievements in 2025
-
-</details>
-
-<details>
-<summary><strong>Ocio y juegos</strong></summary>
+<summary><h2>Ocio y juegos</h2></summary>
 
 - [PuzzleGenio](<https://puzzlegenio.com/es>) — Rompecabezas Gratis: Crucigramas, Sudoku y Más
 - [Google Doodles](<https://doodles.google/>) — Google’s Search Logo Changes for Every Occasion
@@ -1265,7 +1231,7 @@
 </details>
 
 <details>
-<summary><strong>Otros sitios y servicios</strong></summary>
+<summary><h2>Otros sitios y servicios</h2></summary>
 
 - [Internet Archive](<https://archive.org/>) — Biblioteca digital de sitios web, libros y otros contenidos archivados
 - [glup-glup.com](<https://glup-glup.com/magazine/trending/la-increible-vida-de-don-limpio>) — La increíble vida de Don Limpio
@@ -1324,7 +1290,7 @@
 </details>
 
 <details>
-<summary><strong>PDF y documentos</strong></summary>
+<summary><h2>PDF y documentos</h2></summary>
 
 - [El Solucionario](<https://elsolucionario.net/>) — Libros Universitarios Gratis En PDF
 - [4pdf.net](<https://4pdf.net/>) — Tải file PDF Google Drive bị chặn download
@@ -1333,7 +1299,7 @@
 </details>
 
 <details>
-<summary><strong>Software y herramientas</strong></summary>
+<summary><h2>Software y herramientas</h2></summary>
 
 - [Phoronix Test Suite](<https://www.phoronix-test-suite.com/>) — Linux Testing & Benchmarking Platform, Automated Testing, Open-Source Benchmarking
 - [Phoronix](<https://www.phoronix.com/>) — Linux Hardware Reviews & Performance Benchmarks, Open-Source News
@@ -1352,7 +1318,7 @@
 </details>
 
 <details>
-<summary><strong>Viajes y mapas</strong></summary>
+<summary><h2>Viajes y mapas</h2></summary>
 
 - [mapabalizasv16.es](<https://mapabalizasv16.es/>) — Mapa en tiempo real de balizas V16 activas en carreteras de España
 - [Mapas de Apple: rutas, guías y tráfico](<https://maps.apple.com/frame?center=40.36193421148195%2C-3.7058400213389007&span=0.44510274130839633%2C1.0409829566270616>) — Recurso de consulta para viajes o mapas
@@ -1366,7 +1332,7 @@
 </details>
 
 <details>
-<summary><strong>Vídeo y audio</strong></summary>
+<summary><h2>Vídeo y audio</h2></summary>
 
 - [Effect.app](<https://effect.app/features>) — Real-Time Image & Video Effects
 - [lector con audio e IPA](<https://speecher.org/es/>) — Pronunciación de un texto en inglés
