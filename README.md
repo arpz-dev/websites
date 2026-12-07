@@ -3,6 +3,7 @@
 <details>
 <summary><h2>Imágenes y diseño</h2></summary>
 
+- [LogoCreator](<https://www.logo-creator.io/>) — Genera logotipos con IA a partir del nombre, el estilo y los colores de una marca
 - [ClipartMax](<https://www.clipartmax.com/>) — Buscar imágenes y cliparts PNG
 - [Photopea](<https://www.photopea.com/>) — Editor de imágenes en línea
 - [Emojipedia](<https://emojipedia.org/es/apple>) — Emojis de Apple
@@ -72,7 +73,6 @@
 - [GitHub](<https://github.com/jivoi/awesome-osint?tab=readme-ov-file>) — jivoi/awesome-osint: :scream: A curated list of amazingly awesome OSINT
 - [Github Icons, Logos, Symbols](<https://icons8.com/icons/set/github>) — Free Download PNG, SVG
 - [Marcos Ruiz](<https://marcosruiz.github.io/posts/tutorial-introduccion-a-packet-tracer/>) — Tutorial: Introducción a Packet Tracer
-- [Profile Readme Generator](<https://profile-readme-generator.com/en>) — Recurso para perfiles, documentación o proyectos de código
 - [gitascii.com](<https://gitascii.com/>) — GitAscii — GitHub Profile README & ASCII Generator | GitAscii
 - [GPRM : GitHub Profile ReadMe Maker](<https://gprm.itsvg.in/>) — Recurso para perfiles, documentación o proyectos de código
 - [GitHub Profile Readme Generator](<https://githubprofile.com/>) — Create an awesome GitHub profile in minutes
@@ -126,7 +126,6 @@
 - [Manus: Manos a la IA](<https://manus.im/?index=1>) — Herramienta o recurso de inteligencia artificial
 - [Nero AI](<https://ai.nero.com/>) — Free AI Tools for Images & Videos
 - [Constructor de sitios web con IA](<https://readdy.ai/es>) — Crea sitios funcionales con Readdy
-- [Grok](<https://grok.com/?referrer=website>) — Asistente conversacional de xAI
 - [Grok](<https://grok.com/>) — Asistente conversacional de xAI
 - [SpaceXSI](<https://x.ai/news/designing-grok-bot>) — Designing Grok Bot for a world of persistent agents
 - [ATSFriendly.com](<https://www.atsfriendly.com/>) — Free ATS Friendly Resume Checker
@@ -178,7 +177,7 @@
 - [URLGD](<https://urlgd.com/>) — Herramientas para descargar documentos de Google Drive y convertir PDF a JPG
 - [AnkerGames · LEGO Star Wars: The Force Awakens](<https://ankergames.net/game/lego-star-wars-the-force-awakens>) — Página del juego de aventura de LEGO basado en El despertar de la Fuerza
 - [Patches](<https://patchesgameonline.com/es>) — Rompecabezas de lógica espacial en el que completas figuras siguiendo pistas
-- [Google Doodles](<https://www.google.com/doodles/?hl=es-419>) — Archivo de ilustraciones, animaciones y juegos conmemorativos de Google
+- [Google Doodles](<https://doodles.google/?hl=es-419>) — Archivo de ilustraciones, animaciones y juegos conmemorativos de Google
 
 </details>
 
@@ -193,7 +192,7 @@
 <summary><h2>Trabajo y estudios</h2></summary>
 
 - [Gmail](<https://mail.google.com/>) — Correo electrónico de Google
-- [Google Drive](<https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-hero-goto>) — Almacenamiento y gestión de archivos en la nube
+- [Google Drive](<https://drive.google.com/>) — Almacenamiento y gestión de archivos en la nube
 - [LinkedIn](<https://www.linkedin.com/>) — Red profesional y portal de empleo
 - [InfoJobs](<https://www.infojobs.net/>) — Portal de ofertas de trabajo
 - [InfoJobs](<https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=&provinceIds=33&searchByType=province&teleworkingIds=2&educationIds=60&segmentId=&page=1&sortBy=RELEVANCE&onlyForeignCountry=false&countryIds=17&sinceDate=ANY&experienceMin=_1_YEAR&experienceMax=_10_YEARS>) — Portal de ofertas de trabajo
@@ -813,7 +812,6 @@
 - [github.com](<https://github.com/chrizzDev06/DNA-HEART/blob/main/DNAheart.html>) — DNA-HEART/DNAheart.html at main · chrizzDev06/DNA-HEART · GitHub
 - [Dropbox](<https://www.dropbox.com/home>) — Almacenamiento de archivos en la nube
 - [Git](<https://git-scm.com/>) — Recurso de informática
-- [resumemaker.online](<https://www.resumemaker.online/>) — Free Resume Builder & CV Maker Online (Powered by AI ✧)
 - [Rápido, fácil y gratis!](<https://online2pdf.com/>) — Conversor de PDF en línea
 - [Agar.io](<https://www.agar.io/#ffa>) — Recurso de informática
 
@@ -823,7 +821,6 @@
 - [ChatGPT](<https://chatgpt.com/auth/login>) — Asistente conversacional de OpenAI
 - [DeepSeek](<https://chat.deepseek.com/>) — Herramienta o recurso sobre inteligencia artificial
 - [DeepSite - Programación](<https://enzostvs-deepsite.hf.space/projects/new>) — Herramienta o recurso sobre inteligencia artificial
-- [Gemini](<https://gemini.google.com/?hl=es-ES>) — Asistente de Google para consultas y creación de contenido
 - [Perplexity](<https://www.perplexity.ai/>) — Herramienta o recurso sobre inteligencia artificial
 - [Coral AI](<https://www.getcoralai.com/?utm_source=google&utm_medium=cpc&utm_campaign=21612796015&utm_content=710397973367&utm_term=unriddle&utm_adgroup=171580146692&d=c&l=1005493&referrer=https%3A%2F%2Fwww.getcoralai.com%2F%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3D21612796015%26utm_content%3D710397973367%26utm_term%3Dunriddle%26utm_adgroup%3D171580146692%26d%3Dc%26l%3D1005493%26gclid%3DCjwKCAjw3624BhBAEiwAkxgTOrwjiDURwBcmb1WEINb9zCAawrnsICbWV29tlATXpZWL3RMfwJBO6RoChx4QAvD_BwE>) — Herramienta o recurso sobre inteligencia artificial
 - [pixelcut.ai](<https://www.pixelcut.ai/es/mejorar-calidad-de-imagen>) — Herramienta o recurso sobre inteligencia artificial
@@ -838,7 +835,6 @@
 - [Emergent](<https://app.emergent.sh/landing/>) — Build Apps with AI
 - [Wayground](<https://wayground.com/admin>) — Herramienta o recurso sobre inteligencia artificial
 - [GitMind](<https://gitmind.com/>) — AI Powered Mind Map, Flowchart, Whiteboard.
-- [NotebookLM](<https://notebooklm.google.com/?original_referer=https:%2F%2Fsearch.brave.com%23&pli=1>) — Herramienta o recurso sobre inteligencia artificial
 - [NotebookLM](<https://notebooklm.google.com/>) — Herramienta o recurso sobre inteligencia artificial
 - [Stud-IA](<https://app.stud-ia.com/login>) — Página de acceso al servicio
 - [durable.co](<https://durable.co/>) — Durable AI Website Builder and Small Business Software
@@ -962,7 +958,6 @@
 - [archive.org](<https://archive.org/details/mario-kart_202107/Cover.jpg>) — Mario Kart Wii (2008, Nintendo, Nintendo Wii) Europe : Nintendo : Free Download, Borrow, and Streaming : Internet Archive
 - [Emulador Dolphin](<https://es.dolphin-emu.org/>) — Juegos de GameCube/Wii en PC
 - [reddit.com](<https://www.reddit.com/r/Minecraft/comments/n9duoa/minecraft_chest_room_design/?tl=es-es#lightbox>) — Diseño de una sala de cofres en Minecraft : r/Minecraft
-- [CurseForge](<https://www.curseforge.com/?ref=blog.curseforge.com>) — Mods & Addons Leading Community
 - [Moebio](<https://moebio.com/>) — Santiago Ortiz portfolio
 - [Quién es Quién](<http://quienesquienjuego.es/>) — Recurso sobre videojuegos
 - [PlanYour.Date](<https://planyour.date/#register>) — Ask Her Out & Create Cute Date Invites Online
@@ -1017,7 +1012,6 @@
 - [Play Now!](<https://www.gameforbreak.com/>) — Free Online Games on GameforBreak
 - [Creador de Mii](<https://mii.nxw.pw/>) — Recurso sobre videojuegos
 - [Renderizador de Miis (REAL)](<https://mii-unsecure.ariankordi.net/>) — Recurso sobre videojuegos
-- [WigglyPaint](<https://wigglypaint.com/>) — Free Animated Drawing Tool & GIF Creator
 - [Layouts](<https://www.keybr.com/layouts>) — Recurso sobre videojuegos
 - [Tryit Editor v3.7](<https://www.w3schools.com/code/tryit.asp?filename=FSAY89PGZEVO>) — Recurso sobre videojuegos
 - [freehostingeu.com](<https://www.freehostingeu.com/>) — European FREE web hosting, No Ads + FREE domain at .eu5.net
@@ -1050,7 +1044,6 @@
 - [Panel principal - Tinkercad](<https://www.tinkercad.com/dashboard>) — Recurso sobre videojuegos
 - [Brave Search](<https://search.brave.com/search?q=leyenda+de+arturo+y+vega+estrellas&source=desktop>) — leyenda de arturo y vega estrellas
 - [telectronika.com](<https://www.telectronika.com/descargas/packet-tracer/>) — Cisco Packet Tracer 8.2.2 Descarga e Instalación [Direct Link]
-- [Google Drive](<https://drive.google.com/>) — Almacenamiento y gestión de archivos en la nube
 - [Descarga Miro en tu dispositivo](<https://miro.com/es/app/>) — Recurso sobre videojuegos
 - [Tokenizer - OpenAI API](<https://platform.openai.com/tokenizer>) — Recurso sobre videojuegos
 - [LM Studio](<https://lmstudio.ai/>) — Local AI on your computer
@@ -1226,7 +1219,6 @@
 <summary><h2>Ocio y juegos</h2></summary>
 
 - [PuzzleGenio](<https://puzzlegenio.com/es>) — Rompecabezas Gratis: Crucigramas, Sudoku y Más
-- [Google Doodles](<https://doodles.google/>) — Google’s Search Logo Changes for Every Occasion
 
 </details>
 
@@ -1307,7 +1299,6 @@
 - [LabEx](<https://labex.io/es>) — Laboratorios Gratuitos de Linux, DevOps y Ciberseguridad
 - [Nmap: the Network Mapper](<https://nmap.org/>) — Free Security Scanner
 - [Linux Mint Forums - Index page](<https://forums.linuxmint.com/index.php>) — Software o herramienta de uso general
-- [LabEx](<https://labex.io/>) — Free Linux, DevOps & Cybersecurity Labs
 - [Isoflow \| Network Diagrams](<https://isoflow.io/>) — Software o herramienta de uso general
 - [CircuitLab](<https://www.circuitlab.com/editor/>) — Editing "Unnamed Circuit"
 - [Untitled Circuit*](<https://logic.ly/demo/>) — Logic.ly Online Demo
