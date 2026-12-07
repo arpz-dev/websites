@@ -1,6 +1,6 @@
 # Páginas web
 
-[🔎 Buscar por nombre o categoría](https://arpz-dev.github.io/websites/)
+[![Abrir el buscador de páginas web](./search-bar.svg)](https://arpz-dev.github.io/websites/ "Abrir el buscador")
 
 <details>
 <summary><h2>Imágenes y diseño</h2></summary>
