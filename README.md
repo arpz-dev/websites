@@ -1,4 +1,4 @@
-# Directorio de enlaces
+# Páginas web
 
 <details>
 <summary><h2>Imágenes y diseño</h2></summary>
