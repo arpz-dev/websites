@@ -1,6 +1,9 @@
 # Directorio de enlaces
 
-## Imágenes y diseño
+## Directorio por temas
+
+<details>
+<summary><strong>Imágenes y diseño</strong></summary>
 
 - [ClipartMax](<https://www.clipartmax.com/>) — Buscar imágenes y cliparts PNG
 - [Photopea](<https://www.photopea.com/>) — Editor de imágenes en línea
@@ -10,29 +13,44 @@
 - [Ezgif · Recortar GIF](<https://ezgif.com/crop/ezgif-482806ffd06d9e12.gif.html>) — Recorta el área visible de un GIF animado
 - [Pixelcrash](<https://www.pixelcrash.xyz/>) — Dominio señalado por Gridinsoft como posible sitio de phishing
 
-## Modelos 3D
+</details>
+
+<details>
+<summary><strong>Modelos 3D</strong></summary>
 
 - [Sketchfab · Emojis](<https://sketchfab.com/search?q=emojis&type=models>) — Resultados de búsqueda de modelos 3D de emojis
 - [Hyper3D · Rodin](<https://hyper3d.ai/workspace/rodin>) — Genera modelos 3D a partir de texto o imágenes
 - [Spacial](<https://spacial.io/>) — Herramientas de planificación e ingeniería para proyectos residenciales
 
-## Audio
+</details>
+
+<details>
+<summary><strong>Audio</strong></summary>
 
 - [Cleanvoice](<https://app.cleanvoice.ai/beta>) — Elimina muletillas y silencios de grabaciones de voz
 - [ParrotNotes · Comprimir audio](<https://parrotnotes.app/es/tools/comprimir-audio>) — Reduce el tamaño de un archivo de audio en el navegador
 
-## Markdown y GitHub
+</details>
+
+<details>
+<summary><strong>Markdown y GitHub</strong></summary>
 
 - [Editor.md](<https://pandao.github.io/>) — Editor de Markdown con vista previa
 - [Profile README Generator](<https://profile-readme-generator.com/es>) — Creador de README para perfiles de GitHub
 - [Badgen](<https://badgen.net/help#generators>) — Generador de insignias para README
 - [Awesome GitHub · Generador](<https://awesomegithub.web.app/generate>) — Crea un README de perfil con estadísticas de GitHub y vista previa
 
-## Desarrollo web
+</details>
+
+<details>
+<summary><strong>Desarrollo web</strong></summary>
 
 - [CodePen · Demo de sabosugi](<https://codepen.io/sabosugi/full/bNegbmy>) — Demostración interactiva de efectos visuales de tramado y ASCII
 
-## Estudios y aprendizaje
+</details>
+
+<details>
+<summary><strong>Estudios y aprendizaje</strong></summary>
 
 - [ESIC · DAM y DAW](<https://www.esic.edu/landings/cf-dam-daw>) — Información sobre los ciclos formativos
 - [AWS Educate](<https://www.awseducate.com/student/s/content>) — Cursos de AWS
@@ -42,7 +60,10 @@
 - [Google Books](<https://books.google.es/books?id=S9jYCwAAQBAJ&printsec=frontcover>) — Libro de consulta
 - [Fiquipedia](<https://www.fiquipedia.es/>) — Apuntes, ejercicios y otros recursos de física y química
 
-## Inteligencia artificial
+</details>
+
+<details>
+<summary><strong>Inteligencia artificial</strong></summary>
 
 - [Blackbox AI](<https://www.blackbox.ai/>) — Asistente de programación
 - [Pippit](<https://www.pippit.ai/es-es>) — Creación de vídeo y contenido
@@ -52,7 +73,10 @@
 - [SmallPPT](<https://smallppt.com/es>) — Creación de presentaciones
 - [LearningML · Editor](<https://learningml.org/lml-editor/>) — Entrena modelos para clasificar textos, imágenes y datos numéricos
 
-## PDF y gestión de enlaces
+</details>
+
+<details>
+<summary><strong>PDF y gestión de enlaces</strong></summary>
 
 - [PDF24 · Herramientas](<https://tools.pdf24.org/es/todas-las-herramientas>) — Unir, dividir y comprimir PDF
 - [PDF24 · PNG a PDF](<https://tools.pdf24.org/es/png-a-pdf>) — Convertir imágenes a PDF
@@ -60,28 +84,43 @@
 - [Enlace corto de Google](<https://g.co/kgs/rCdEFJ>) — Abre el Doodle del Día de la Tierra de 2015, con un test para descubrir qué animal eres
 - [JJL Moya · Enlace de descarga directa de Drive](<https://www.jjlmoya.es/utilidades/enlace-descarga-directa-google-drive/>) — Convierte un enlace compartido de Google Drive en un enlace de descarga directa
 
-## Redes
+</details>
+
+<details>
+<summary><strong>Redes</strong></summary>
 
 - [WinBox de MikroTik](<https://mikrotik.com/download/winbox>) — Configuración de routers
 
-## Mapas
+</details>
+
+<details>
+<summary><strong>Mapas</strong></summary>
 
 - [Mapa Radar](<https://maparadar.es/>) — Consulta ubicaciones de radares de tráfico en España
 
-## Descargas y juegos
+</details>
+
+<details>
+<summary><strong>Descargas y juegos</strong></summary>
 
 - [URLGD](<https://urlgd.com/>) — Herramientas para descargar documentos de Google Drive y convertir PDF a JPG
 - [AnkerGames · LEGO Star Wars: The Force Awakens](<https://ankergames.net/game/lego-star-wars-the-force-awakens>) — Página del juego de aventura de LEGO basado en El despertar de la Fuerza
 - [Patches](<https://patchesgameonline.com/es>) — Rompecabezas de lógica espacial en el que completas figuras siguiendo pistas
 - [Google Doodles](<https://www.google.com/doodles/?hl=es-419>) — Archivo de ilustraciones, animaciones y juegos conmemorativos de Google
 
-## Accesorios de escritorio
+</details>
+
+<details>
+<summary><strong>Accesorios de escritorio</strong></summary>
 
 - [Work Louder · WRK Mat](<https://worklouder.cc/wrk-mat>) — Alfombrilla de escritorio
 
+</details>
+
 ## Marcadores del navegador
 
-### Marcadores de IA
+<details>
+<summary><strong>Marcadores de IA</strong></summary>
 
 - [Google Gemini](<https://gemini.google.com/app>) — Asistente de Google para consultas y creación de contenido
 - [ChatGPT](<https://chatgpt.com/>) — Asistente conversacional de OpenAI
@@ -95,7 +134,10 @@
 - [SpaceXSI](<https://x.ai/news/designing-grok-bot>) — Designing Grok Bot for a world of persistent agents
 - [ATSFriendly.com](<https://www.atsfriendly.com/>) — Free ATS Friendly Resume Checker
 
-### Trabajo y estudios
+</details>
+
+<details>
+<summary><strong>Trabajo y estudios</strong></summary>
 
 - [Gmail](<https://mail.google.com/>) — Correo electrónico de Google
 - [Google Drive](<https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-hero-goto>) — Almacenamiento y gestión de archivos en la nube
@@ -104,11 +146,15 @@
 - [InfoJobs](<https://www.infojobs.net/jobsearch/search-results/list.xhtml?keyword=&provinceIds=33&searchByType=province&teleworkingIds=2&educationIds=60&segmentId=&page=1&sortBy=RELEVANCE&onlyForeignCountry=false&countryIds=17&sinceDate=ANY&experienceMin=_1_YEAR&experienceMax=_10_YEARS>) — Portal de ofertas de trabajo
 - [Autoescuela Almagro](<https://autoescuelaalmagro.org/>) — Recurso para trámites, trabajo o estudios
 
-#### Cataluña
+<details>
+<summary><strong>Cataluña</strong></summary>
 
 - [Gencat.cat](<https://web.gencat.cat/es/inici/index.html>) — Recurso para trámites, trabajo o estudios
 
-#### Comunidad de Madrid
+</details>
+
+<details>
+<summary><strong>Comunidad de Madrid</strong></summary>
 
 - [Agencia Tributaria: Inicio](<https://sede.agenciatributaria.gob.es/>) — Recurso para trámites, trabajo o estudios
 - [Tesorería General Seguridad Social](<https://portal.seg-social.gob.es/wps/portal/importass/importass/inicio>) — Recurso para trámites, trabajo o estudios
@@ -118,22 +164,32 @@
 - [Bono Cultural Joven](<https://beneficiarios.2025.bonoculturajoven.gob.es/petitions>) — Recurso para trámites, trabajo o estudios
 - [Portal Ciudadano](<https://oficinavirtualempleo.comunidad.madrid/Area1/>) — Recurso para trámites, trabajo o estudios
 
-#### Currículum
+</details>
+
+<details>
+<summary><strong>Currículum</strong></summary>
 
 - [FlowCV](<https://app.flowcv.com/resumes>) — Recurso para trámites, trabajo o estudios
 
-#### Entrevista
+</details>
+
+<details>
+<summary><strong>Entrevista</strong></summary>
 
 - [Front End Interview Handbook](<https://www.frontendinterviewhandbook.com/es/>) — Recurso para trámites, trabajo o estudios
 
-#### Estudios
+</details>
+
+<details>
+<summary><strong>Estudios</strong></summary>
 
 - [EducaMadrid](<https://www.educa2.madrid.org/educamadrid/>) — Información y herramientas de consulta académica
 - [Educaweb.com](<https://www.educaweb.com/>) — Información y herramientas de consulta académica
 - [Inicio](<https://www.ign.es/web/ign/portal/inicio>) — Instituto Geográfico Nacional
 - [National Geographic España](<https://www.nationalgeographic.com.es/>) — Web Oficial · Ciencia, naturaleza, historia y viajes
 
-#### Estudios · Autoescuela
+<details>
+<summary><strong>Autoescuela</strong></summary>
 
 - [Autoescuela Nâyer](<https://www.autoescuelanayer.es/>) — Preparación y trámites para el permiso de conducir
 - [Facilauto Alumno](<https://alumno.examentrafico.com/#/login/0>) — Preparación y trámites para el permiso de conducir
@@ -142,27 +198,45 @@
 - [Autoescuela Virtual](<http://www.s551963162.mialojamiento.es/AE/>) — Tests Permisos Conducir
 - [Autoescuela Almagro - Clases On-live](<https://almagroautoescuela.com/>) — Preparación y trámites para el permiso de conducir
 
-#### Estudios · BECAS
+</details>
+
+<details>
+<summary><strong>BECAS</strong></summary>
 
 - [Sede Electrónica](<https://sede.educacion.gob.es/sede/login/inicio.jjsp?idConvocatoria=2256>) — Ministerio de Educación, Formación Profesional y Deportes
 
-#### Estudios · ESO - Escuela Secundaria Obligatoria
+</details>
+
+<details>
+<summary><strong>ESO - Escuela Secundaria Obligatoria</strong></summary>
 
 - [AulaVirtual Narcis Monturiol](<https://aulavirtual32.educa.madrid.org/ies.narcismonturiol.parla/>) — Información y herramientas de consulta académica
 - [Disfruta Las Matemáticas](<https://www.disfrutalasmatematicas.com/>) — Información y herramientas de consulta académica
 
-#### Estudios · FP - Formación Profesional
+</details>
+
+<details>
+<summary><strong>FP - Formación Profesional</strong></summary>
 
 - [TodoFP](<https://www.todofp.es/como-cuando-y-donde-estudiar/fp-ccaa.html>) — Ministerio de Educación, Formación Profesional y Deportes
 - [todofp.es](<https://www.todofp.es/que-estudiar/familias-profesionales/informatica-comunicaciones/des-aplicaciones-multiplataforma.html>) — Técnico Superior en Desarrollo de Aplicaciones Multiplataforma - TodoFP | Ministerio de Educación, Formación Profesional y Deportes
 - [CETYS](<https://fpsuperiorufv.es/>) — Ciclos Formativos de Grado Superior
 
-#### Estudios · FP - Formación Profesional · Grado Superior
+<details>
+<summary><strong>Grado Superior</strong></summary>
 
 - [Classroom](<https://classroom.google.com/>) — Información sobre ciclos de Formación Profesional
 - [Secretaría Virtual Comunidad de Madrid](<https://raices.madrid.org/secretariavirtual/>) — Información sobre ciclos de Formación Profesional
 
-#### Estudios · Información Académica · Ayudas
+</details>
+
+</details>
+
+<details>
+<summary><strong>Información Académica</strong></summary>
+
+<details>
+<summary><strong>Ayudas</strong></summary>
 
 - [Brainly](<https://brainly.lat/>) — Material de consulta para estudiantes
 - [Rincón del Vago](<https://www.rincondelvago.com/>) — Material de consulta para estudiantes
@@ -173,7 +247,10 @@
 - [Cheatography](<https://cheatography.com/>) — Material de consulta para estudiantes
 - [Diffchecker](<https://www.diffchecker.com/>) — Material de consulta para estudiantes
 
-#### Estudios · Información Académica · Enciclopedias
+</details>
+
+<details>
+<summary><strong>Enciclopedias</strong></summary>
 
 - [Wikipedia](<https://es.wikipedia.org/wiki/Wikipedia:Portada>) — Enciclopedia colaborativa en línea
 - [WikiArt.org](<https://www.wikiart.org/es>) — Fuente de consulta y referencia
@@ -181,26 +258,48 @@
 - [Minecraft Wiki](<https://es.minecraft.wiki/>) — Fuente de consulta y referencia
 - [Nintendo Wiki](<https://nintendo.fandom.com/es/wiki/Nintendo_Wiki>) — Fuente de consulta y referencia
 
-#### Estudios · Información Académica · Historia
+</details>
+
+<details>
+<summary><strong>Historia</strong></summary>
 
 - [Didactalia](<https://didactalia.net/comunidad/materialeducativo>) — Información y herramientas de consulta académica
 - [Mapa España para Imprimir](<https://www.campingarmanello.com/mapa-de-espana-para-imprimir/>) — Información y herramientas de consulta académica
 
-#### Estudios · Información Académica · Matemáticas
+</details>
+
+<details>
+<summary><strong>Matemáticas</strong></summary>
 
 - [GeoGebra](<https://www.geogebra.org/>) — Herramientas interactivas de matemáticas
 
-#### Estudios · Información Académica · Tecnología
+</details>
+
+<details>
+<summary><strong>Tecnología</strong></summary>
 
 - [Prometec](<https://www.prometec.net/>) — Información y herramientas de consulta académica
 
-#### Extremadura
+</details>
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Extremadura</strong></summary>
 
 - [Juntaex.es](<https://www.juntaex.es/>) — Punto Único de Acceso a la Información de la Junta de Extremadura
 
-### Ocio, cultura y viajes
+</details>
 
-#### Arquitectura
+</details>
+
+<details>
+<summary><strong>Ocio, cultura y viajes</strong></summary>
+
+<details>
+<summary><strong>Arquitectura</strong></summary>
 
 - [HomeByMe](<https://home.by.me/es/>) — Recurso de arquitectura
 - [idealista](<https://www.idealista.com/>) — Recurso de arquitectura
@@ -208,12 +307,16 @@
 - [polyspaace](<https://polyspaace.com/>) — assets and addons for Blender
 - [Vfxmed](<https://www.vfxmed.com/2024/08/blender-interior-essentials-pro-complete-crack-2024-download/>) — Blender Interior Essentials Pro Complete Crack 2024 Download
 
-#### Arte
+</details>
+
+<details>
+<summary><strong>Arte</strong></summary>
 
 - [Google Arts &amp; Culture](<https://artsandculture.google.com/>) — Recurso de arte
 - [ArtStation](<https://www.artstation.com/?sort_by=community&dimension=all>) — Recurso de arte
 
-#### Arte · Edición
+<details>
+<summary><strong>Edición</strong></summary>
 
 - [Tooooools.app](<https://www.tooooools.app/>) — Recurso de arte
 - [Adobe](<https://www.adobe.com/es/>) — Recurso de arte
@@ -227,32 +330,52 @@
 - [Calendarpedia](<https://www.calendarpedia.com/>) — Your source for calendars
 - [iCalendario](<https://icalendario.net/>) — Recurso de arte
 
-#### Arte · Fotos
+</details>
+
+<details>
+<summary><strong>Fotos</strong></summary>
 
 - [Depositphotos](<https://depositphotos.com/>) — Recurso de arte
 
-#### Arte · GIF
+</details>
+
+<details>
+<summary><strong>GIF</strong></summary>
 
 - [Gifs Animados e Iconos](<https://www.gifss.com/>) — Recurso de arte
 - [GIFER](<https://gifer.com/es>) — Recurso de arte
 - [GIPHY](<https://giphy.com/>) — Recurso de arte
 - [Imgur](<https://imgur.com/>) — Recurso de arte
 
-#### Arte · Pixelart
+</details>
+
+<details>
+<summary><strong>Pixelart</strong></summary>
 
 - [Pixilart](<https://www.pixilart.com/>) — Recurso de arte
 
-#### Deportes
+</details>
+
+</details>
+
+<details>
+<summary><strong>Deportes</strong></summary>
 
 - [Juegos Olímpicos](<https://www.olympics.com/es/olympic-games>) — Recurso de deportes
 - [Football Kit Archive](<https://www.footballkitarchive.com/es/>) — Recurso de deportes
 - [Wikiloc : wikiloc.com](<https://es.wikiloc.com/wikiloc/user.do?id=620299>) — Rutas, Waypoints y Fotos de Baltasar 2006
 
-#### Hora y Tiempo
+</details>
+
+<details>
+<summary><strong>Hora y Tiempo</strong></summary>
 
 - [Reloj Mundial](<https://24timezones.com/reloj_hora_exacta.php#/map>) — Recurso de hora y tiempo
 
-#### Lectura
+</details>
+
+<details>
+<summary><strong>Lectura</strong></summary>
 
 - [PDF Bangla Book Download](<https://bdebooks.com/>) — Bengali eBook Collection
 - [E-book library](<https://vdoc.pub/>) — Recurso de lectura
@@ -272,7 +395,8 @@
 - [Convertio](<https://convertio.co/es/>) — Convertidor de archivos
 - [Libib](<https://www.libib.com/>) — Aplicación web de gestión de bibliotecas
 
-#### Lectura · Anime y Mangas
+<details>
+<summary><strong>Anime y Mangas</strong></summary>
 
 - [Crunchyroll](<https://www.crunchyroll.com/es-es/>) — Recurso sobre anime y manga
 - [AnimeFLV](<https://www3.animeflv.net/>) — Recurso sobre anime y manga
@@ -286,7 +410,10 @@
 - [Novel Cool](<https://es.novelcool.com/>) — Recurso sobre anime y manga
 - [Uchuujin Projects](<https://uchuujinmangas.com/>) — Recurso sobre anime y manga
 
-#### Lectura · Blogs
+</details>
+
+<details>
+<summary><strong>Blogs</strong></summary>
 
 - [Mandoli's Blog](<https://mandoli.wordpress.com/>) — Recurso de lectura
 - [Listado Manga · Blog](<https://www.listadomanga.es/>) — Recurso de lectura
@@ -294,11 +421,17 @@
 - [Art by Oskar Stålberg](<https://oskarstalberg.tumblr.com/>) — Recurso de lectura
 - [blogbmw.fr](<https://www.blogbmw.fr/histoires-de-bmw-lepopee-incroyable-en-f1/>) — Histoires de BMW : l'incroyable épopée en F1
 
-#### Lectura · Cómics
+</details>
+
+<details>
+<summary><strong>Cómics</strong></summary>
 
 - [Nos cambiamos a 9comics.com](<https://descarga-comic.blogspot.com/>) — Recurso de lectura y consulta sobre cómics
 
-#### Lectura · Noticias y revistas
+</details>
+
+<details>
+<summary><strong>Noticias y revistas</strong></summary>
 
 - [EL MUNDO](<https://www.elmundo.es/>) — Recurso de lectura
 - [EL PAÍS](<https://elpais.com/>) — Recurso de lectura
@@ -310,16 +443,27 @@
 - [KD Presse](<https://kdpresse.com/>) — Recurso de lectura
 - [Shangay.com](<https://shangay.com/>) — Recurso de lectura
 
-#### Lectura · Poemas
+</details>
+
+<details>
+<summary><strong>Poemas</strong></summary>
 
 - [Poemas del Alma](<https://www.poemas-del-alma.com/>) — Recurso de lectura
 
-#### Música
+</details>
+
+</details>
+
+<details>
+<summary><strong>Música</strong></summary>
 
 - [LETRAS.COM](<https://www.letras.com/>) — Recurso para escuchar o explorar música
 - [Rythm](<https://rythm.fm/>) — Recurso para escuchar o explorar música
 
-#### Películas / Series
+</details>
+
+<details>
+<summary><strong>Películas / Series</strong></summary>
 
 - [Doramasflix](<https://doramasflix.co/>) — Recurso de películas / series
 - [Mira Popcorn Time](<https://watch.popcorntime.app/>) — Recurso de películas / series
@@ -330,15 +474,27 @@
 - [JustWatch](<https://www.justwatch.com/>) — The Streaming Guide
 - [Adult Swim Shows](<https://www.adultswim.com/videos>) — Recurso de películas / series
 
-#### Tiendas · Decoración
+</details>
+
+<details>
+<summary><strong>Tiendas</strong></summary>
+
+<details>
+<summary><strong>Decoración</strong></summary>
 
 - [IKEA](<https://www.ikea.com/es/es/>) — Recurso de tiendas
 
-#### Tiendas · Lectura
+</details>
+
+<details>
+<summary><strong>Lectura</strong></summary>
 
 - [Panini](<https://www.panini.es/shp_esp_es/>) — Recurso de tiendas
 
-#### Tiendas · Ropa
+</details>
+
+<details>
+<summary><strong>Ropa</strong></summary>
 
 - [TIENDAS VINTAGE MADRID](<https://www.google.com/maps/d/viewer?mid=1Al2WtKD7IKP55UvYQAS4OFyBQMOal1I&ll=40.418101296507444%2C-3.6928505499999975&z=13>) — Recurso de tiendas
 - [Adidas](<https://www.adidas.es/>) — Recurso de tiendas
@@ -361,7 +517,10 @@
 - [Zara](<https://www.zara.com/es/es/srpls-mujer-looks-l1877.html?v1=2419666>) — Recurso de tiendas
 - [Zeeman. Tan sencillo puede ser.](<https://www.zeeman.com/es-es>) — Recurso de tiendas
 
-#### Tiendas · Tecnología
+</details>
+
+<details>
+<summary><strong>Tecnología</strong></summary>
 
 - [Amazon](<https://www.amazon.es/>) — Tienda en línea
 - [PcComponentes.com](<https://www.pccomponentes.com/>) — Recurso de tiendas
@@ -369,7 +528,12 @@
 - [Cartooncorp](<https://cartooncorp.es/>) — Recurso de tiendas
 - [Tuink](<https://www.tuink.es/>) — Recurso de tiendas
 
-#### Turismo
+</details>
+
+</details>
+
+<details>
+<summary><strong>Turismo</strong></summary>
 
 - [Google Maps](<https://www.google.es/maps/@39.2138386,-6.0946286,8z?hl=es&entry=ttu&g_ep=EgoyMDI1MDQxMy4wIKXMDSoASAFQAw%3D%3D>) — Mapas, búsqueda de lugares y planificación de rutas
 - [Google Earth](<https://www.google.es/intl/es/earth/index.html>) — Información para visitar destinos
@@ -378,7 +542,8 @@
 - [Mirador Madrid](<https://www.miradormadrid.com/descargar-mapas-de-madrid-metro-y-autobuses/>) — Información para visitar destinos
 - [Urbex map (Lugares Abandonados)](<https://easyurbex.com/free-urbex-map/>) — Información para visitar destinos
 
-#### Turismo · Hoteles y apartamentos
+<details>
+<summary><strong>Hoteles y apartamentos</strong></summary>
 
 - [Airbnb](<https://www.airbnb.es/>) — Búsqueda de alojamiento
 - [Destinia](<https://destinia.com/en/>) — Búsqueda de alojamiento
@@ -386,19 +551,35 @@
 - [Booking.com](<https://www.booking.com/index.es.html>) — Búsqueda de alojamiento
 - [Tripadvisor](<https://www.tripadvisor.es/>) — Búsqueda de alojamiento
 
-#### Turismo · Información de lugares
+</details>
+
+<details>
+<summary><strong>Información de lugares</strong></summary>
 
 - [OpenStreetMap](<https://www.openstreetmap.org/#map=14/41.37217/2.12817&layers=NG>) — Mapa colaborativo del mundo
 
-#### Turismo · Información de lugares · España
+<details>
+<summary><strong>España</strong></summary>
 
 - [transportes.gob.es](<https://www.transportes.gob.es/>) — Ministerio de Transportes y Movilidad Sostenible ESPAÑA
 
-#### Turismo · Información de lugares · España · Aragón · Zaragoza
+<details>
+<summary><strong>Aragón</strong></summary>
+
+<details>
+<summary><strong>Zaragoza</strong></summary>
 
 - [Ayuntamiento de Zaragoza](<https://www.zaragoza.es/sede/>) — Información local y servicios del destino
 
-#### Turismo · Información de lugares · España · Cataluña · Barcelona
+</details>
+
+</details>
+
+<details>
+<summary><strong>Cataluña</strong></summary>
+
+<details>
+<summary><strong>Barcelona</strong></summary>
 
 - [Ayuntamiento de Barcelona](<https://www.barcelona.cat/es>) — Información local y servicios del destino
 - [ATM](<https://www.atm.cat/es/atm>) — Información local y servicios del destino
@@ -407,7 +588,12 @@
 - [FGC](<https://www.fgc.cat/>) — Ferrocarrils de la Generalitat de Catalunya
 - [Moventis](<https://www.moventis.es/es>) — Información local y servicios del destino
 
-#### Turismo · Información de lugares · España · Comunidad de Madrid
+</details>
+
+</details>
+
+<details>
+<summary><strong>Comunidad de Madrid</strong></summary>
 
 - [Ayuntamiento de Madrid](<https://www.madrid.es/portal/site/munimadrid>) — Información local y servicios del destino
 - [MadridBuses](<https://www.madridbuses.com/>) — Información local y servicios del destino
@@ -417,25 +603,52 @@
 - [Carné joven](<https://carnejovenmadrid.com/>) — Información local y servicios del destino
 - [fmkarate.com](<https://www.fmkarate.com/>) — Federación Madrileña de Karate y D.A
 
-#### Turismo · Información de lugares · España · Comunidad Valenciana · Alicante
+</details>
+
+<details>
+<summary><strong>Comunidad Valenciana</strong></summary>
+
+<details>
+<summary><strong>Alicante</strong></summary>
 
 - [Ayuntamiento de Alicante](<https://www.alicante.es/es>) — Información local y servicios del destino
 
-#### Turismo · Información de lugares · España · Comunidad Valenciana · Castellón
+</details>
+
+<details>
+<summary><strong>Castellón</strong></summary>
 
 - [Ayuntamiento de Castelló de la Plana](<https://www.castello.es/es/inicio>) — Información local y servicios del destino
 
-#### Turismo · Información de lugares · España · Comunidad Valenciana · Valencia
+</details>
+
+<details>
+<summary><strong>Valencia</strong></summary>
 
 - [Ayuntamiento de València](<https://www.valencia.es/cas/inicio>) — Información local y servicios del destino
 - [Metrovalencia](<https://www.metrovalencia.es/es/>) — Información local y servicios del destino
 - [EMT Valencia](<https://www.emtvalencia.es/ciudadano/index.php>) — Información local y servicios del destino
 
-#### Turismo · Museos
+</details>
+
+</details>
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Museos</strong></summary>
 
 - [Museos Metro Madrid](<https://museosmetromadrid.es/>) — Información sobre museos y visitas
 
-#### Turismo · Transporte · Avión
+</details>
+
+<details>
+<summary><strong>Transporte</strong></summary>
+
+<details>
+<summary><strong>Avión</strong></summary>
 
 - [Iberia](<https://www.iberia.com/es/>) — Consulta de vuelos y servicios aéreos
 - [Ryanair](<https://www.ryanair.com/es/es>) — Consulta de vuelos y servicios aéreos
@@ -443,34 +656,57 @@
 - [Expedia.es](<https://www.expedia.es/>) — Consulta de vuelos y servicios aéreos
 - [Eluleka](<https://www.eluleka.es/>) — Consulta de vuelos y servicios aéreos
 
-#### Turismo · Transporte · Avión · Aeropuertos · España
+<details>
+<summary><strong>Aeropuertos</strong></summary>
+
+<details>
+<summary><strong>España</strong></summary>
 
 - [Aena](<https://www.aena.es/es/pasajeros/pasajeros.html>) — Información para pasajeros del aeropuerto
 - [Aeropuertos Spain](<https://www.aeropuertomadrid-barajas.com/>) — Información para pasajeros del aeropuerto
 
-#### Turismo · Transporte · Avión · Aeropuertos · Italia
+</details>
+
+<details>
+<summary><strong>Italia</strong></summary>
 
 - [Rome Fiumicino Airport](<https://www.adr.it/web/aeroporti-di-roma-en/>) — Información para pasajeros del aeropuerto
 - [Milan Malpensa Airport](<https://www.milanomalpensa-airport.com/en>) — Información para pasajeros del aeropuerto
 
-#### Turismo · Transporte · Barco
+</details>
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Barco</strong></summary>
 
 - [Bus Nàutic](<https://www.alsa.es/servicios-turisticos/bus-nautic>) — Información para visitar destinos
 
-#### Turismo · Transporte · Bus
+</details>
+
+<details>
+<summary><strong>Bus</strong></summary>
 
 - [Alsa](<https://www.alsa.es/>) — Consulta de rutas y servicios de autobús
 - [Avanza](<https://www.avanzabus.com/>) — Consulta de rutas y servicios de autobús
 - [SAMAR](<https://samar.es/>) — Consulta de rutas y servicios de autobús
 - [Monbus](<https://www.monbus.es/es>) — Consulta de rutas y servicios de autobús
 
-#### Turismo · Transporte · Coche
+</details>
+
+<details>
+<summary><strong>Coche</strong></summary>
 
 - [DGT](<https://www.dgt.es/inicio/>) — Información para visitar destinos
 - [Uber](<https://www.uber.com/es/es-es/>) — Información para visitar destinos
 - [Cabify](<https://cabify.com/es>) — Información para visitar destinos
 
-#### Turismo · Transporte · Tren
+</details>
+
+<details>
+<summary><strong>Tren</strong></summary>
 
 - [Renfe](<https://www.renfe.com/es/es>) — Consulta de trayectos y servicios ferroviarios
 - [Ouigo](<https://www.ouigo.com/es/>) — Consulta de trayectos y servicios ferroviarios
@@ -479,21 +715,40 @@
 - [Trainline](<https://www.thetrainline.com/es/companias-ferroviarias/ouigo>) — Consulta de trayectos y servicios ferroviarios
 - [trenes.com](<https://www.trenes.com/>) — Consulta de trayectos y servicios ferroviarios
 
-### Tecnología
+</details>
+
+</details>
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Tecnología</strong></summary>
 
 - [AirNav Radar](<https://en.airnavradar.com/>) — Recurso tecnológico
 - [PeekYou](<https://www.peekyou.com/>) — Recurso tecnológico
 
-#### Electrónica
+<details>
+<summary><strong>Electrónica</strong></summary>
 
 - [Tinkercad](<https://www.tinkercad.com/login?next=%2Fthings%2Faxt0S3UG9Wj-editing-components%2Feditel%3Flessonid%3DEFU6PEHIXGFUR1J%26projectid%3DOGK4Q7VL20FZRV9%26collectionid%3DOMOZACHJ9IR8LRE%26tenant%3Dcircuits#/lesson-viewer>) — Página de acceso al servicio
 
-#### Informática · Hardware
+</details>
+
+<details>
+<summary><strong>Informática</strong></summary>
+
+<details>
+<summary><strong>Hardware</strong></summary>
 
 - [service.shure.com](<https://service.shure.com/Service/s/?language=en_US&region=en-US>) — Recurso de informática
 - [iFixit](<https://es.ifixit.com/>) — Recurso de informática
 
-#### Informática · Software
+</details>
+
+<details>
+<summary><strong>Software</strong></summary>
 
 - [Medicat USB](<https://medicatusb.com/>) — Recurso de informática
 - [Hiren's BootCD PE](<https://www.hirensbootcd.org/>) — Recurso de informática
@@ -509,7 +764,8 @@
 - [Rápido, fácil y gratis!](<https://online2pdf.com/>) — Conversor de PDF en línea
 - [Agar.io](<https://www.agar.io/#ffa>) — Recurso de informática
 
-#### Informática · Software · Inteligencia artificial
+<details>
+<summary><strong>Inteligencia artificial</strong></summary>
 
 - [ChatGPT](<https://chatgpt.com/auth/login>) — Asistente conversacional de OpenAI
 - [DeepSeek](<https://chat.deepseek.com/>) — Herramienta o recurso sobre inteligencia artificial
@@ -536,7 +792,10 @@
 - [perplexity.ai](<https://www.perplexity.ai/comet/es>) — Nevegador Comet: un asistente personal de IA
 - [resumemaker.online](<https://www.resumemaker.online/es>) — CV Maker y Creador de Curriculum Gratuito (con IA ✧)
 
-#### Informática · Software · Plataformas digitales
+</details>
+
+<details>
+<summary><strong>Plataformas digitales</strong></summary>
 
 - [YouTube](<https://www.youtube.com/>) — Plataforma de vídeos
 - [Netflix](<https://www.netflix.com/browse>) — Recurso de informática
@@ -559,7 +818,10 @@
 - [Twitter](<https://x.com/?lang=es>) — Recurso de informática
 - [Cosmos](<https://www.cosmos.so/>) — Recurso de informática
 
-#### Informática · Software · Programación
+</details>
+
+<details>
+<summary><strong>Programación</strong></summary>
 
 - [GitHub](<https://github.com/login>) — Página de acceso al servicio
 - [Codédex](<https://www.codedex.io/>) — Material o herramienta de programación
@@ -587,28 +849,51 @@
 - [Web Developer Portfolio](<https://josecarlosalmansa.com/en/>) — José Carlos Almansa Pérez
 - [myCompiler](<https://www.mycompiler.io/es/new/sql>) — Crear un nuevo programa SQL
 
-#### Informática · Software · Programación · Sitios Web (CMS)
+<details>
+<summary><strong>Sitios Web (CMS)</strong></summary>
 
 - [WordPress.com](<https://wordpress.com/es/>) — Material o herramienta de programación
 
-#### Informática · Software · Programación · Terminal
+</details>
+
+<details>
+<summary><strong>Terminal</strong></summary>
 
 - [JSLinux](<https://bellard.org/jslinux/>) — Recurso para trabajar desde la línea de comandos
 
-#### Informática · Software · Redes
+</details>
+
+</details>
+
+<details>
+<summary><strong>Redes</strong></summary>
 
 - [FossFLOW](<https://stan-smith.github.io/FossFLOW/>) — Isometric Diagramming Tool
 - [VPS Cloud](<https://clouding.io/>) — Recurso sobre redes informáticas
 
-#### Informática · Software · Servidores · Discord
+</details>
+
+<details>
+<summary><strong>Servidores</strong></summary>
+
+<details>
+<summary><strong>Discord</strong></summary>
 
 - [Discord Bot's](<https://discord.com/login?redirect_to=%2Fdevelopers%2Fapplications%2F1290282320225370165%2Fbot>) — Página de acceso al servicio
 
-#### Informática · Software · Servidores · Minecraft
+</details>
+
+<details>
+<summary><strong>Minecraft</strong></summary>
 
 - [Servidor Aternos](<https://aternos.org/server/>) — Recurso sobre Minecraft
 
-#### Informática · Software · Videojuegos
+</details>
+
+</details>
+
+<details>
+<summary><strong>Videojuegos</strong></summary>
 
 - [CurseForge](<https://www.curseforge.com/>) — Recurso sobre videojuegos
 - [ROMs List - Emulator Games](<https://www.emulatorgames.net/roms/>) — Recurso sobre videojuegos
@@ -633,13 +918,17 @@
 - [Mi impresión de cartas de pokemon](<https://www.mypokecard.com/es/>) — Imagen personalizada de criatura pokemon con mi foto y ataques
 - [Crea tu carta Pokemon](<https://www.pokecardgenerator.com/es>) — Generador de Cartas Pokemon
 
-#### Informática · Software · Videojuegos · Consola
+<details>
+<summary><strong>Consola</strong></summary>
 
 - [Xbox](<https://www.xbox.com/es-ES/>) — Recurso sobre videojuegos
 - [PlayStation®](<https://www.playstation.com/es-es/about-playstation-store/>) — Recurso sobre videojuegos
 - [Nintendo](<https://www.nintendo.com/es-es/>) — Recurso sobre videojuegos
 
-#### Informática · Software · Videojuegos · Online
+</details>
+
+<details>
+<summary><strong>Online</strong></summary>
 
 - [dverso studio](<https://tools.dverso.io/bgremove/>) — Recurso sobre videojuegos
 - [Gartic Phone](<https://garticphone.com/es>) — Recurso sobre videojuegos
@@ -845,14 +1134,28 @@
 - [Hatter - Gnome-look.org](<https://www.gnome-look.org/p/2146096>) — Recurso sobre videojuegos
 - [Google I/O 2026](<https://io.google/2026/>) — Recurso sobre videojuegos
 
-#### Informática · Software · Videojuegos · PC
+</details>
+
+<details>
+<summary><strong>PC</strong></summary>
 
 - [Epic Games](<https://www.epicgames.com/site/es-ES/home>) — Recurso sobre videojuegos
 - [Riot Games](<https://www.riotgames.com/es>) — Recurso sobre videojuegos
 - [Steam](<https://store.steampowered.com/?l=spanish>) — Recurso sobre videojuegos
 - [airconsole.com](<https://www.airconsole.com/>) — AirConsole: juegos multijugador para amigos
 
-### Desarrollo web
+</details>
+
+</details>
+
+</details>
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Desarrollo web</strong></summary>
 
 - [kiro.dev](<https://kiro.dev/>) — Kiro: Bring engineering rigor to agentic development
 - [es.squarespace.com](<https://es.squarespace.com/>) — Creador de páginas web – Crea tu propio sitio web fácilmente — Squarespace
@@ -863,7 +1166,10 @@
 - [protocol-explorer-alpha.vercel.app](<https://protocol-explorer-alpha.vercel.app/>) — Protocol Explorer · Learn how the internet works
 - [Anime.js](<https://animejs.com/>) — JavaScript Animation Engine
 
-### Educación y consulta
+</details>
+
+<details>
+<summary><strong>Educación y consulta</strong></summary>
 
 - [Wii Cursors](<https://es.pinterest.com/pin/905575437595973671/>) — Material de estudio o consulta
 - [freecomputerbooks.com](<https://freecomputerbooks.com/>) — Free Computer, Programming, Mathematics, Technical Books, Lecture Notes and Tutorials
@@ -875,7 +1181,10 @@
 - [Ratatype](<https://www.ratatype.es/typing-games/race/select-hero/>) — El mejor juego de mecanografía y test de velocidad gratis
 - [juega y estudia con Ratatype](<https://www.ratatype.es/typing-games/>) — Mejores juegos de mecanografía para niños y adultos
 
-### Imágenes y diseño
+</details>
+
+<details>
+<summary><strong>Imágenes y diseño</strong></summary>
 
 - [Wii Cursors](<https://www.rw-designer.com/cursor-set/wii>) — Recurso de edición gráfica o diseño
 - [All effects](<https://photofunia.com/>) — PhotoFunia: Free pic editor online with library of picture effects & photo filters
@@ -909,7 +1218,10 @@
 - [LottieFiles Blog](<https://lottiefiles.com/blog/working-with-lottie-animations/generative-icons-free-animated-ui-icons?via=top_nav>) — Generative Icons: Open-Source Animated UI Icons for Your App
 - [PNG to ICO Converter](<https://convertico.com/>) — Free Online ICO & Icon Converter
 
-### Inteligencia artificial
+</details>
+
+<details>
+<summary><strong>Inteligencia artificial</strong></summary>
 
 - [posterlounge.es](<https://www.posterlounge.es/artistas/claude-monet/>) — Cuadros de Claude Monet | Posterlounge.es
 - [bolt.new](<https://bolt.new/>) — Bolt AI builder: Websites, apps & prototypes
@@ -926,7 +1238,10 @@
 - [iArt.ai](<https://www.iart.ai/es/javascript-animation>) — Creador de animaciones JavaScript con IA
 - [webreactiva.com](<https://www.webreactiva.com/blog/mejores-skills-codex>) — Las mejores skills para Codex: potencia tu desarrollo con agentes de IA
 
-### Markdown y GitHub
+</details>
+
+<details>
+<summary><strong>Markdown y GitHub</strong></summary>
 
 - [github.com](<https://github.com/Genymobile/scrcpy/releases/tag/v3.3.1>) — Release scrcpy v3.3.1 · Genymobile/scrcpy · GitHub
 - [GitHub](<https://github.com/jivoi/awesome-osint?tab=readme-ov-file>) — jivoi/awesome-osint: :scream: A curated list of amazingly awesome OSINT
@@ -939,12 +1254,18 @@
 - [Awesome Github Profile](<https://zzetao.github.io/awesome-github-profile/>) — Recurso para perfiles, documentación o proyectos de código
 - [githubachievements.com](<https://githubachievements.com/>) — 100% Guide to Get Github Achievements in 2025
 
-### Ocio y juegos
+</details>
+
+<details>
+<summary><strong>Ocio y juegos</strong></summary>
 
 - [PuzzleGenio](<https://puzzlegenio.com/es>) — Rompecabezas Gratis: Crucigramas, Sudoku y Más
 - [Google Doodles](<https://doodles.google/>) — Google’s Search Logo Changes for Every Occasion
 
-### Otros sitios y servicios
+</details>
+
+<details>
+<summary><strong>Otros sitios y servicios</strong></summary>
 
 - [Internet Archive](<https://archive.org/>) — Biblioteca digital de sitios web, libros y otros contenidos archivados
 - [glup-glup.com](<https://glup-glup.com/magazine/trending/la-increible-vida-de-don-limpio>) — La increíble vida de Don Limpio
@@ -1000,13 +1321,19 @@
 - [Medium: Read and write stories.](<https://medium.com/>) — Sitio web de Medium: Read and write stories.
 - [Monkeytype](<https://monkeytype.com/>) — A minimalistic, customizable typing test
 
-### PDF y documentos
+</details>
+
+<details>
+<summary><strong>PDF y documentos</strong></summary>
 
 - [El Solucionario](<https://elsolucionario.net/>) — Libros Universitarios Gratis En PDF
 - [4pdf.net](<https://4pdf.net/>) — Tải file PDF Google Drive bị chặn download
 - [Stirling PDF - 30M+ Downloads](<https://www.stirling.com/>) — Herramienta para documentos
 
-### Software y herramientas
+</details>
+
+<details>
+<summary><strong>Software y herramientas</strong></summary>
 
 - [Phoronix Test Suite](<https://www.phoronix-test-suite.com/>) — Linux Testing & Benchmarking Platform, Automated Testing, Open-Source Benchmarking
 - [Phoronix](<https://www.phoronix.com/>) — Linux Hardware Reviews & Performance Benchmarks, Open-Source News
@@ -1022,7 +1349,10 @@
 - [circuitverse.org/simulator](<https://circuitverse.org/simulator>) — Software o herramienta de uso general
 - [The best VPN for speed and security](<https://protonvpn.com/>) — Software o herramienta de uso general
 
-### Viajes y mapas
+</details>
+
+<details>
+<summary><strong>Viajes y mapas</strong></summary>
 
 - [mapabalizasv16.es](<https://mapabalizasv16.es/>) — Mapa en tiempo real de balizas V16 activas en carreteras de España
 - [Mapas de Apple: rutas, guías y tráfico](<https://maps.apple.com/frame?center=40.36193421148195%2C-3.7058400213389007&span=0.44510274130839633%2C1.0409829566270616>) — Recurso de consulta para viajes o mapas
@@ -1033,10 +1363,15 @@
 - [HiChee](<https://hichee.com/>) — Check and Compare Airbnb, Booking.com, and Vrbo Vacation Rental Prices
 - [satellites.pro](<https://satellites.pro/>) — World map, satellite view // Earth map online service
 
-### Vídeo y audio
+</details>
+
+<details>
+<summary><strong>Vídeo y audio</strong></summary>
 
 - [Effect.app](<https://effect.app/features>) — Real-Time Image & Video Effects
 - [lector con audio e IPA](<https://speecher.org/es/>) — Pronunciación de un texto en inglés
 - [Speechify](<https://speechify.com/es/text-reader/>) — Lector de texto gratis. Lee texto en voz alta gratis
 - [LetMeSpeech](<https://letmespeech.com/es/>) — Lector de texto a voz interactivo
 - [acvmultimedia.com](<https://www.acvmultimedia.com/servicios-web/comprimir-video>) — Comprimir vídeo online gratis, sin perder calidad
+
+</details>
