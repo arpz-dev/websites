@@ -90,6 +90,7 @@
 <details>
 <summary><h2>Desarrollo web</h2></summary>
 
+- [W3Schools](<https://www.w3schools.com/>) — Tutoriales, referencias y ejercicios interactivos de HTML, CSS, JavaScript y otras tecnologías web
 - [CodePen · Demo de sabosugi](<https://codepen.io/sabosugi/full/bNegbmy>) — Demostración interactiva de efectos visuales de tramado y ASCII
 - [kiro.dev](<https://kiro.dev/>) — Kiro: Bring engineering rigor to agentic development
 - [es.squarespace.com](<https://es.squarespace.com/>) — Creador de páginas web – Crea tu propio sitio web fácilmente — Squarespace
