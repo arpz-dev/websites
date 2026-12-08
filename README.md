@@ -119,6 +119,7 @@
 <details>
 <summary><h2>Inteligencia artificial</h2></summary>
 
+- [OpenClaw](<https://openclaw.ai/>) — Asistente de IA de código abierto para organizar tareas y automatizar flujos de trabajo
 - [Blackbox AI](<https://www.blackbox.ai/>) — Asistente de programación
 - [Pippit](<https://www.pippit.ai/es-es>) — Creación de vídeo y contenido
 - [Nemo Video](<https://www.nemovideo.com/>) — Edición de vídeo
