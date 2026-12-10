@@ -90,6 +90,8 @@
 <details>
 <summary><h2>Desarrollo web</h2></summary>
 
+- [El Código ASCII](<https://elcodigoascii.com.ar/>) — Tabla de códigos ASCII en español con equivalencias numéricas para letras, números y caracteres especiales
+- [Tabla Unicode de SYMBL](<https://symbl.cc/es/unicode-table/>) — Tabla de caracteres Unicode organizada por bloques, con puntos de código y símbolos para copiar
 - [W3Schools](<https://www.w3schools.com/>) — Tutoriales, referencias y ejercicios interactivos de HTML, CSS, JavaScript y otras tecnologías web
 - [CodePen · Demo de sabosugi](<https://codepen.io/sabosugi/full/bNegbmy>) — Demostración interactiva de efectos visuales de tramado y ASCII
 - [kiro.dev](<https://kiro.dev/>) — Kiro: Bring engineering rigor to agentic development
